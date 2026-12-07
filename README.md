@@ -2,8 +2,6 @@
 An interactive Healthcare Dashboard developed using Microsoft Power BI to analyze 2,000 synthetic patient records. It includes 8 KPI cards, 6 visualizations, and 5 interactive slicers to explore patient visits, revenue, admissions, demographics, and hospital operations. Power Query and DAX are used for data cleaning, transformation, and analysis.
 
 
-# 🏥 Healthcare Analysis Dashboard using Power BI
-
 ## 📌 Project Overview
 
 The Healthcare Analysis Dashboard is an interactive Power BI project designed to analyze hospital operations using 2,000 synthetic patient visit records. It provides insights into patient visits, hospital revenue, admission patterns, patient demographics, and healthcare performance.
