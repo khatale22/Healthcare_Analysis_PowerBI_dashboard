@@ -75,7 +75,7 @@ Explore the project files below:
 - 📊 **Power BI Dashboard:** [Download PBIT File](https://github.com/khatale22/Healthcare_Analysis_PowerBI_dashboard/blob/main/Healthcare_Dashboard_Analysis.pbit)
 - 📊 **Power BI Dashboard:** [Download PBIX File](https://github.com/khatale22/Healthcare_Analysis_PowerBI_dashboard/blob/main/Healthcare_Dashboard_Analysis.pbix)
 - 🏥 **Healthcare Dataset:** [Download CSV Dataset](https://github.com/khatale22/Healthcare_Analysis_PoweraBI_dashboard/blob/main/Healthcare_PowerBI_Assignment_Dataset_2000_Rows.csv)
-- 🖼️ **Dashboard Preview:** [View Dashboard](https://github.com/khatale22/Healthcare_Analysis_PoweraBI_dashboard/blob/main/Healthcare_Analysis_Dashboard.png)
+- 🖼️ **Dashboard Preview:** [View Dashboard](https://github.com/khatale22/Healthcare_Analysis_PowerBI_dashboard/blob/main/Healthcare_Dashboard_Analysis.png)
 
 ## 💡 Project Outcome
 
